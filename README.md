@@ -29,4 +29,4 @@ Run tests using:
 - Maven command: `mvn clean test`
 
 ## Author
-Automation Engineer in transition from Manual to Automation Testing.
+Marelyn Mayté Rodas Monroy
